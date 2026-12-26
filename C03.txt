@@ -1,0 +1,7 @@
+Baseline:
+- Use a rolling median and MAD (median absolute deviation) for each numeric
+  feature, or a simple EWMA with fixed upper/lower limits.
+
+Candidate:
+- Use an any Forest or robust standardization followed by a local
+  outlier model.
